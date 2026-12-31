@@ -1,0 +1,63 @@
+/* A lighter glass navigation and an edge-hugging social capsule. */
+body.option-c{--nav-h:82px}
+body.option-c .header .head-inner{min-height:var(--nav-h);width:min(1660px,calc(100% - 44px))}
+body.option-c .header .brand img{width:106px}
+body.option-c .header .brand span{font-size:11px}
+body.option-c .header .nav a{min-height:44px}
+body.option-c .header .lang-btn{min-height:44px;padding-block:9px}
+.about-header{margin-bottom:-82px}
+.about-header .header-inner{min-height:82px;width:min(1660px,calc(100% - 44px))}
+.about-header .brand img{width:106px}
+.about-header .brand span{font-size:11px}
+.about-hero .about-hero-inner{padding-top:139px;min-height:497px}
+body.option-c .social-rail{
+ left:3px;right:auto;padding:3px;gap:3px;
+ border:1px solid #c8e2f465;border-radius:22px;
+ background:linear-gradient(150deg,#e9f5ff72,#cde4f545);
+ backdrop-filter:blur(14px) saturate(130%);-webkit-backdrop-filter:blur(14px) saturate(130%);
+ box-shadow:0 3px 12px #061c351f,inset 0 1px 0 #ffffff50;
+}
+body.option-c .social-rail a{
+ width:34px;height:34px;background:#f1f8ff90;box-shadow:inset 0 1px 0 #ffffff65,0 2px 5px #0c3d6a12;
+ border:1px solid #d5e8f43d;color:#125b91;
+}
+body.option-c .header:not(.is-scrolled)~.social-rail{
+ background:linear-gradient(150deg,#d7efff26,#b8ddff14);
+ border-color:#b5dcff70;
+}
+body.option-c .header:not(.is-scrolled)~.social-rail a{
+ color:#e5f4ff;background:#b5dcff22;border-color:#c1e1ff50;box-shadow:inset 0 1px 0 #ffffff25;
+}
+body.option-c .social-rail a:hover,body.option-c .social-rail a:focus-visible{
+ background:#dcefffdb;color:#0b4f85;border-color:#a9d6f1;
+}
+@media(max-width:1100px){
+ body.option-c{--nav-h:84px}
+ .about-header{margin-bottom:-84px}.about-header .header-inner{min-height:84px}
+ .about-hero .about-hero-inner{padding-top:141px}
+ body.option-c .header .lang-btn{min-height:48px}
+}
+@media(max-width:720px){
+ .about-header .header-inner{width:calc(100% - 28px)}
+ .about-header .brand img{width:98px}.about-header .brand span{font-size:8px}
+ .about-hero .about-hero-inner{padding-top:122px;min-height:0}
+}
+@media(max-width:620px){
+ body.option-c .header .head-inner{width:calc(100% - 24px)}
+ body.option-c .header .brand img{width:96px}
+ body.option-c .header .brand span{font-size:8px}
+ body.option-c .social-rail{left:4px;bottom:max(4px,env(safe-area-inset-bottom));padding:3px;gap:2px}
+ body.option-c .social-rail a{width:40px;height:40px}
+}
+@media(max-width:360px){
+ body.option-c .header .brand span,.about-header .brand span{display:none}
+}
+/* The bottom capsule can sit over both a dark banner and light content on small screens. */
+@media(max-width:850px){
+ body.option-c .social-rail,body.option-c .header:not(.is-scrolled)~.social-rail{
+ background:linear-gradient(150deg,#edf7ff91,#d3e9f86b);border-color:#b8dbf291;
+ }
+ body.option-c .social-rail a,body.option-c .header:not(.is-scrolled)~.social-rail a{
+ color:#125b91;background:#f1f8ffc9;border-color:#d5e8f47d;
+ }
+}

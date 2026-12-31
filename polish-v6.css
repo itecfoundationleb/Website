@@ -1,0 +1,39 @@
+/* Restrained dimensional polish: tactile controls, consistent icon badges and authentic interface imagery. */
+body.option-c .featured-art.syndicate-art{height:218px;position:relative;display:block;background:linear-gradient(145deg,#f9fcff,#e6eff7)!important;border-radius:12px;border:1px solid #dce6ef;box-shadow:inset 0 2px 5px #ffffff,inset 0 -3px 8px #c7d8e54d;overflow:hidden}
+body.option-c .featured-art.syndicate-art img{position:absolute!important;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(100% - 26px)!important;height:calc(100% - 26px)!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center!important;mix-blend-mode:multiply;border-radius:0!important;display:block}
+body.option-c .featured-project{grid-template-columns:minmax(0,240px) minmax(0,1fr);align-items:center}
+.career-feature-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:45px;padding-block:45px}
+.actual-career{margin:0;display:flex;flex-direction:column;align-items:center;gap:11px;min-width:0;padding:5px 0}
+.actual-career-frame{display:block;width:100%;max-width:575px;overflow:hidden;isolation:isolate;border:6px solid #b9d6ed;border-radius:14px;box-shadow:0 20px 45px #04192d7c,inset 0 1px 0 #fff;transform:perspective(900px) rotateY(-5deg) rotateX(2deg);transition:transform .28s ease,box-shadow .28s ease;line-height:0;background:#f0f6fb}
+.actual-career-frame:hover,.actual-career-frame:focus-visible{transform:none;box-shadow:0 23px 48px #04192d82}
+.actual-career-frame img{display:block;width:100%;height:auto;max-width:none;object-fit:contain}
+.actual-career figcaption{font-size:13px;color:#d3e8fa;text-align:center;line-height:1.4}
+html[dir=rtl] .actual-career-frame{transform:perspective(900px) rotateY(5deg) rotateX(2deg)}
+.actual-program-screen{width:min(88%,285px);border:4px solid #123c62;border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 7px 0 #0b2c4b,0 12px 19px #12355242;transform:perspective(600px) rotateY(-5deg);align-self:center;line-height:0}
+.actual-program-screen img{width:100%;height:auto;object-fit:contain}
+body.option-c .btn{border-radius:9px!important;position:relative;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;min-height:46px;white-space:normal}
+body.option-c .btn.blue:not(.hero .btn),body.option-c .project-quick-links a{background:linear-gradient(180deg,#2389d6 0,#096cb8 56%,#075897 100%);color:white;border:1px solid #075e9c;box-shadow:inset 0 1px 0 #ffffff66,0 3px 0 #084b7a,0 6px 13px #085b9c30}
+body.option-c .btn.white,body.option-c .blue-banner .hero-ctas .blue{background:linear-gradient(180deg,#fff 0%,#e9f5ff 100%);color:#124777;border:1px solid #e4f4ff;box-shadow:inset 0 1px 0 white,0 3px 0 #9cc1dc,0 7px 18px #00182c40}
+body.option-c .blue-banner .hero-ctas .outline-light,body.option-c .contact .btn.outline-light{background:linear-gradient(180deg,#ffffff1b,#ffffff08);box-shadow:inset 0 1px 0 #ffffff3c,0 3px 0 #061c32a8,0 7px 13px #00172936;border:1px solid #acd0eb91;color:#fff}
+body.option-c .btn:hover,body.option-c .project-quick-links a:hover{transform:translateY(-2px)}
+body.option-c .btn:active,body.option-c .project-quick-links a:active{transform:translateY(2px);box-shadow:inset 0 2px 4px #001d3838,0 1px 0 #315d814d}
+body.option-c .btn:focus-visible,body.option-c .project-quick-links a:focus-visible{outline:3px solid #8bcfff;outline-offset:4px}
+body.option-c .header .lang-btn,body.option-c .header .hamburger{border-radius:10px;box-shadow:inset 0 1px 0 #ffffff35,0 2px 0 #061f38,0 4px 10px #03172a44;background:linear-gradient(180deg,#ffffff20,#ffffff08)}
+body.option-c .header .lang-btn:active,body.option-c .header .hamburger:active{transform:translateY(1px);box-shadow:inset 0 1px 3px #020e24}
+body.option-c .service>.icon,body.option-c .process-step>.icon,body.option-c .value-list>div>.icon{display:block;width:54px;height:54px;padding:11px;border-radius:14px;background:linear-gradient(145deg,#fff 0%,#e6f2fd 60%,#c8e2f6 100%);color:#0865ae;border:1px solid #c4deef;stroke-width:1.65;box-shadow:inset 0 1px 1px #ffffff,0 3px 0 #bdd6e9,0 5px 10px #164d7b1e;flex:none}
+body.option-c .process-step>.icon{width:46px;height:46px;padding:9px;margin-bottom:16px}
+body.option-c .value-list>div>.icon{width:43px;height:43px;padding:8px;border-radius:12px}
+body.option-c .metric>.icon{width:46px;height:46px;padding:8px;background:linear-gradient(145deg,#ffffff25,#a3d6ff0a);border:1px solid #a3d6ff6f;border-radius:12px;box-shadow:inset 0 1px 0 #ffffff28,0 3px 0 #001f4290;stroke-width:1.7;color:#c7e9ff}
+body.option-c .social-rail{padding:5px;gap:3px;background:linear-gradient(150deg,#ffffffef,#e8f4ffdd);box-shadow:inset 0 1px 0 #fff,0 5px 15px #08294940;border:1px solid #d8e9f8}
+body.option-c .social-rail a{background:linear-gradient(155deg,#ffffffdf,#e0effb70);box-shadow:inset 0 1px 0 #fff,0 1px 2px #0e447821;border:1px solid #c9dceb3d;transition:transform .18s ease,box-shadow .18s ease;color:#126bb4}
+body.option-c .social-rail a:hover{box-shadow:0 3px 8px #184c7d33;transform:scale(1.08)}
+body.option-c .social-rail a[aria-label=WhatsApp] .icon{width:22px;height:22px}
+body.option-c .story-play{background:linear-gradient(180deg,#fff,#dceeff);box-shadow:0 3px 0 #a1c4e1,0 5px 12px #001a3b4f;border:1px solid #eef8ff}
+body.option-c .project-close,body.option-c #filmClose,body.option-c .project-gallery-bar button{border:1px solid #b9d3e7;box-shadow:inset 0 1px 0 #fff,0 2px 0 #bfd5e5,0 3px 6px #16466b18;background:linear-gradient(180deg,#fff,#e4f0fa)}
+@media(max-width:850px){body.option-c .featured-project{grid-template-columns:minmax(0,190px) minmax(0,1fr)}.career-feature-inner{gap:26px}}
+@media(max-width:620px){body.option-c .featured-project{grid-template-columns:1fr}.featured-project .syndicate-art{height:188px!important}.career-feature-inner{grid-template-columns:1fr;gap:20px;padding-block:36px}.actual-career-frame,html[dir=rtl] .actual-career-frame{transform:none;border-width:4px;border-radius:9px}.actual-career figcaption{font-size:12px}.metric>.icon{width:38px!important;height:38px!important;padding:6px!important}.social-rail a[aria-label=WhatsApp] .icon{width:21px!important;height:21px!important}.social-rail{gap:2px!important}.service>.icon{width:48px!important;height:48px!important;padding:9px!important}}
+@media(prefers-reduced-motion:reduce){body.option-c .btn,body.option-c .project-quick-links a,.actual-career-frame,body.option-c .social-rail a{transition:none!important;transform:none!important}}
+body.option-c .btn.outlined,body.option-c .project-details-btn{border:1px solid #b9d2e5;border-radius:8px;background:linear-gradient(180deg,#fff,#edf5fc);box-shadow:inset 0 1px 0 #fff,0 2px 0 #c0d4e5,0 4px 9px #18396019;transition:transform .18s,box-shadow .18s;min-height:45px;color:#17466c}
+body.option-c .project-details-btn:hover,body.option-c .btn.outlined:hover{transform:translateY(-2px)}
+body.option-c .project-details-btn:active,body.option-c .btn.outlined:active{transform:translateY(2px);box-shadow:inset 0 2px 4px #184a711e}
+body.option-c .highlight-line>div a{border:1px solid #c9dfef;background:linear-gradient(180deg,#fbfdff,#e3f1fb);box-shadow:0 2px 0 #c5dbea}

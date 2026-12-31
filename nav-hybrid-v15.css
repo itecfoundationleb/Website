@@ -1,0 +1,26 @@
+/* Hybrid: normal text links, one gentle raised glass state for the active section. */
+@media(min-width:1101px){
+ html.nav-hybrid-preview body.option-c .header .nav,html.nav-hybrid-preview .about-header nav{gap:7px}
+ html.nav-hybrid-preview body.option-c .header .nav a,html.nav-hybrid-preview .about-header nav a{
+  display:flex;align-items:center;justify-content:center;min-height:40px;padding:9px 12px;
+  border:1px solid transparent;border-radius:10px;color:#f0f8ff;font-size:14px;font-weight:600;line-height:1.3;
+  background:transparent;box-shadow:none;transition:color .18s,background .18s,box-shadow .18s,border-color .18s;
+ }
+ html.nav-hybrid-preview body.option-c .header .nav a.is-active,html.nav-hybrid-preview .about-header nav a.active{
+  color:#fff;background:linear-gradient(155deg,#8bc9f65c,#216da85c);
+  border-color:#b0e0ff91;box-shadow:inset 0 1px 0 #e1f3ff75,inset 0 -1px 0 #11588f70,0 3px 6px #06244055;
+ }
+ html.nav-hybrid-preview body.option-c .header .nav a.is-active::after{display:none}
+ html.nav-hybrid-preview body.option-c .header .nav a:not(.is-active):hover,
+ html.nav-hybrid-preview .about-header nav a:not(.active):hover{color:#a6ddff;background:#cbeaff12}
+}
+@media(min-width:1101px) and (max-width:1280px){
+ html.nav-hybrid-preview body.option-c .header .nav a,html.nav-hybrid-preview .about-header nav a{padding-inline:9px;font-size:13px}
+ html.nav-hybrid-preview body.option-c .header .nav,html.nav-hybrid-preview .about-header nav{gap:5px}
+}
+@media(max-width:1100px){
+ html.nav-hybrid-preview body.option-c .header .nav.is-open,html.nav-hybrid-preview .about-header nav.open{background:linear-gradient(150deg,rgba(8,43,73,.97),rgba(18,65,103,.95))}
+ html.nav-hybrid-preview body.option-c .header .nav.is-open a,html.nav-hybrid-preview .about-header nav.open a{border:1px solid transparent;background:none;box-shadow:none;color:#f0f8ff;min-height:45px;border-radius:9px}
+ html.nav-hybrid-preview body.option-c .header .nav.is-open a.is-active,html.nav-hybrid-preview .about-header nav.open a.active{background:linear-gradient(155deg,#8bc9f65c,#216da85c);border-color:#b0e0ff91;box-shadow:inset 0 1px 0 #e1f3ff75,0 3px 6px #06244055;color:#fff}
+}
+@media(prefers-reduced-motion:reduce){html.nav-hybrid-preview body.option-c .header .nav a,html.nav-hybrid-preview .about-header nav a{transition:none}}

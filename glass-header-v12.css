@@ -1,0 +1,45 @@
+/* The fixed visual rhythm of the banner continues behind the frosted header. */
+body.option-c .header,.about-header{
+ background:linear-gradient(105deg,rgba(7,39,69,.48),rgba(22,73,112,.39) 65%,rgba(22,73,112,.54));
+ backdrop-filter:blur(18px) saturate(138%);
+ -webkit-backdrop-filter:blur(18px) saturate(138%);
+ border-bottom:1px solid rgba(194,225,255,.28);
+ box-shadow:0 5px 25px #04182926,inset 0 1px 0 #ffffff24;
+ transition:background .22s ease,box-shadow .22s ease;
+}
+body.option-c .header.is-scrolled,.about-header.is-scrolled{
+ background:linear-gradient(105deg,rgba(7,39,69,.89),rgba(22,73,112,.83));
+ box-shadow:0 5px 25px #04182926;
+}
+body.option-c .header{margin-bottom:calc(-1 * var(--nav-h))}
+body.option-c .blue-banner .hero-inner{padding-top:var(--nav-h);min-height:calc(590px + var(--nav-h))}
+body.option-c .header .head-inner,.about-header .header-inner{width:min(1540px,calc(100% - 56px))}
+@media(min-width:1101px){body.option-c .header .nav,.about-header nav{margin-inline:auto}}
+@media(min-width:1500px){body.option-c .header .head-inner,.about-header .header-inner{width:min(1660px,calc(100% - 64px))}}
+@media(max-width:1100px){body.option-c .blue-banner .hero-inner{min-height:calc(510px + var(--nav-h))}}
+@media(max-width:620px){
+ body.option-c .header .head-inner,.about-header .header-inner{width:calc(100% - 28px)}
+ body.option-c .blue-banner .hero-inner{padding-top:0;min-height:0}
+ body.option-c .blue-banner .hero-copy,html[dir=rtl] body.option-c .blue-banner .hero-copy{padding-top:calc(268px + var(--nav-h))}
+ body.option-c .blue-banner .banner-visual,html[dir=rtl] body.option-c .blue-banner .banner-visual{height:calc(335px + var(--nav-h))}
+ body.option-c .blue-banner .hero-slide-panel{top:calc(12px + var(--nav-h))}
+}
+.about-header{margin-bottom:-100px}
+.about-hero .about-hero-inner{padding-top:157px;min-height:515px}
+@media(max-width:720px){
+ .about-header{margin-bottom:-92px}
+ .about-hero .about-hero-inner{padding-top:130px;min-height:0}
+}
+@media(prefers-reduced-motion:reduce){body.option-c .header,.about-header{transition:none}}
+/* Remove the legacy hero offset, so the photo actually continues under the header. */
+body.option-c .blue-banner{padding-top:0}
+body.option-c .blue-banner .banner-photo img.hero-slide{transition:opacity .85s ease}
+body.option-c .blue-banner .banner-photo img.hero-slide.is-visible{transition:opacity .85s ease}
+#slideNumber{direction:ltr;unicode-bidi:isolate}
+@media(max-width:620px){
+ body.option-c .blue-banner .hero-slide-panel{top:calc(var(--nav-h) + 158px)}
+}
+@media(max-width:850px) and (min-width:621px){
+ body.option-c .blue-banner .banner-photo img.hero-slide{object-position:75% 50%}
+}
+body.option-c .impact-metrics .metric .icon{width:36px;height:36px;padding:7px}

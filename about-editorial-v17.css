@@ -1,0 +1,23 @@
+/* Editorial concept mockup only. No image or oversized date. */
+.about-header{margin-bottom:0;background:linear-gradient(110deg,#082e51f5,#174c77ee);box-shadow:0 4px 16px #133a5e18}
+.about-hero.about-editorial{background:linear-gradient(110deg,#ffffff 0%,#f7fbff 100%);color:#153b5e;border-bottom:1px solid #dbe8f3}
+.about-hero.about-editorial .about-hero-inner{padding:65px 0 61px;display:grid;grid-template-columns:1.65fr 1fr;gap:58px;align-items:center;min-height:0}
+.about-editorial .kicker{color:#1b75b5;font-size:13px;letter-spacing:.09em}
+.about-editorial h1{font-size:clamp(46px,5.4vw,76px);line-height:1.08;font-weight:750;color:#123b62;margin:10px 0 11px;letter-spacing:-.04em}
+.about-editorial p.institution-name{font-size:clamp(18px,1.8vw,25px);font-weight:650;color:#1e6ba4;line-height:1.35;margin:0 0 20px;max-width:660px}
+.about-editorial .about-editorial-copy>p:not(.institution-name){font-size:18px;color:#4f6579;max-width:670px;line-height:1.72;margin-bottom:25px}
+.about-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;color:#436681;font-size:13px;font-weight:600;margin-bottom:25px;line-height:1.45}
+.about-meta-divider{height:14px;width:1px;background:#b7c9d9;margin-inline:4px}.about-meta .founding-dot{background:#2786c5;box-shadow:none}
+.about-editorial-actions{display:flex;flex-wrap:wrap;gap:13px}
+.button.editorial-outline{background:#fff;color:#245f90;border:1px solid #abc8df;box-shadow:0 2px 0 #c8dfef}
+.about-editorial-focus{align-self:center;border-left:1px solid #b8d7ed;padding:12px 0 12px 30px}
+html[dir=rtl] .about-editorial-focus{border-left:0;border-right:1px solid #b8d7ed;padding:12px 30px 12px 0}
+.focus-row{padding:16px 0;border-bottom:1px solid #d9e6f0}
+.focus-row:last-child{border-bottom:0;padding-bottom:0}
+.focus-row b{color:#164973;font-size:18px;display:block;margin-bottom:4px}
+.about-editorial .focus-row p{font-size:15px;color:#556e82;line-height:1.55;margin:0}
+html[dir=rtl] .about-editorial h1{direction:ltr;unicode-bidi:isolate;text-align:right}
+@media(max-width:900px){.about-hero.about-editorial .about-hero-inner{gap:28px;padding:45px 0}}
+@media(max-width:720px){.about-hero.about-editorial .about-hero-inner{grid-template-columns:1fr;gap:30px;padding:38px 0}
+.about-editorial h1{font-size:42px}.about-editorial .about-editorial-copy>p:not(.institution-name){font-size:16px}.about-editorial-focus,html[dir=rtl] .about-editorial-focus{border:0;border-top:1px solid #c4dceb;padding:23px 0 0}
+}
