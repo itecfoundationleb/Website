@@ -1,0 +1,6 @@
+.section-view-all{display:flex;justify-content:center;margin:28px 0 0}
+.section-view-all .btn{min-height:48px}
+
+/* Keep the homepage as a curated overview; complete archives live on their own pages. */
+#training-stories .news-more-heading,#training-stories .initiative-grid,#training-stories .highlight-line{display:none}
+#programGrid .program-card:nth-child(n+3){display:none}

@@ -1,0 +1,36 @@
+/* More room for the brand at the side; balanced center navigation and utility control. */
+@media(min-width:1101px){
+ body.option-c .header .head-inner,.about-header .header-inner{width:min(1460px,calc(100% - 72px));display:flex;gap:clamp(16px,2vw,36px)}
+ body.option-c .header .nav,.about-header nav{margin-inline:auto;gap:clamp(12px,1.45vw,25px)}
+ body.option-c .header .head-actions,.about-header .actions{flex:none}
+}
+@media(min-width:1101px) and (max-width:1260px){
+ body.option-c .header .brand span,.about-header .brand span{font-size:10px;max-width:143px}
+ body.option-c .header .nav a,.about-header nav a{font-size:14px}
+}
+.impact-section{padding:48px 0 52px;background:linear-gradient(117deg,#081e38,#0b365d 57%,#164c78);position:relative;color:#fff;overflow:hidden}
+.impact-section:before{content:"";position:absolute;pointer-events:none;inset:0;background:radial-gradient(ellipse at 80% 90%,#1176d033,transparent 52%);opacity:.8}
+.impact-section>.shell{position:relative}
+.impact-heading{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:28px}
+.impact-heading .eyebrow{color:#8bd2ff}
+.impact-heading h2{font-size:clamp(33px,4vw,52px);font-weight:700;color:#fff;line-height:1.12;margin:8px 0 0}
+.impact-heading p{max-width:440px;color:#deebf7;line-height:1.7;font-size:16px;margin:0}
+body.option-c .impact-metrics{grid-template-columns:repeat(4,minmax(0,1fr));padding:0;border:1px solid #b5dcff38;gap:0;border-radius:13px;background:#d8edff0a;box-shadow:inset 0 1px 0 #e2f4ff29,0 18px 46px #02183435;margin:0}
+body.option-c .impact-metrics .metric{padding:26px 16px;min-height:128px;flex-direction:column;text-align:center;justify-content:center;gap:12px;align-items:center;border-color:#b5dcff38}
+body.option-c .impact-metrics .metric:last-child{border:0}
+body.option-c .impact-metrics .metric .icon{width:27px;height:27px;color:#90c9f3;stroke-width:1.6}
+body.option-c .impact-metrics .metric strong{font-size:clamp(34px,4.2vw,58px);color:#e3f2ff;letter-spacing:-.035em;font-variant-numeric:tabular-nums;transition:color .35s,text-shadow .5s;line-height:1.12}
+body.option-c .impact-metrics .metric span{display:block;color:#d5e6f4;font-size:14px;line-height:1.4;margin-top:6px;font-weight:600}
+body.option-c .impact-metrics.is-complete .metric strong{color:#67c8ff;text-shadow:0 0 18px #36b9ff9e,0 0 38px #2d92ee40}
+@media(min-width:901px){body.option-c .impact-metrics:has(.metric:nth-child(5)){grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:900px){.impact-section{padding:35px 0 40px}body.option-c .impact-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}body.option-c .impact-metrics .metric:nth-child(2n){border-inline-end:0}body.option-c .impact-metrics .metric:nth-child(n+3){border-top:1px solid #b5dcff38}body.option-c .impact-metrics .metric:nth-child(5){grid-column:1/-1;border-top:1px solid #b5dcff38}}
+@media(max-width:620px){.impact-heading{display:block;margin-bottom:22px}.impact-heading p{padding-top:12px}.impact-section{padding:30px 0 34px}body.option-c .impact-metrics .metric{padding:19px 8px;min-height:120px;gap:7px}body.option-c .impact-metrics .metric span{font-size:13px}}
+@media(prefers-reduced-motion:reduce){body.option-c .impact-metrics .metric strong{transition:none}}
+
+/* Lead with learners on compact screens, then a balanced two-by-two grid. */
+@media(max-width:900px){
+ body.option-c .impact-metrics:has(.metric-learners) .metric-learners{grid-column:1/-1;border-inline-end:0;background:#8bbdff0a}
+ body.option-c .impact-metrics:has(.metric-learners) .metric:nth-child(n+2){grid-column:auto;border-top:1px solid #b5dcff38}
+ body.option-c .impact-metrics:has(.metric-learners) .metric:nth-child(2n){border-inline-end:1px solid #b5dcff38}
+ body.option-c .impact-metrics:has(.metric-learners) .metric:nth-child(3),body.option-c .impact-metrics:has(.metric-learners) .metric:nth-child(5){border-inline-end:0}
+}

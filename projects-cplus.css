@@ -1,0 +1,50 @@
+/* C+ portfolio: independent addition to the editorial layout */
+.project-showcase{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:20px 0 38px;align-items:stretch}
+.project-feature-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fff;border:1px solid #dbe6ef;border-radius:8px;box-shadow:0 9px 25px rgba(22,53,84,.06);transition:box-shadow .25s,transform .25s}
+.project-feature-card:hover{transform:translateY(-4px);box-shadow:0 17px 36px rgba(22,53,84,.12)}
+.project-cover{width:100%;display:block;position:relative;overflow:hidden;background:#103251;aspect-ratio:16/10;border:0;text-align:start;cursor:pointer;padding:0}
+.project-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .6s cubic-bezier(.2,.6,.2,1);max-width:none}
+.project-feature-card:hover .project-cover img,.project-cover:focus-visible img{transform:scale(1.035)}
+.project-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#102f4e00 66%,#071f3b8c)}
+.project-cover .project-kind{position:absolute;z-index:2;inset-inline-start:18px;bottom:17px;background:#f9fcfff0;border:1px solid #fff9;color:#163f66;padding:8px 12px;font-size:13px;font-weight:650;border-radius:5px;line-height:1.25}
+.project-card-content{padding:24px 25px 25px;flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.project-kicker{color:#0873c9;font-size:13px;letter-spacing:.07em;text-transform:uppercase;font-weight:700;margin:0 0 12px}
+.project-card-content h3{font:400 clamp(25px,2.35vw,34px)/1.17 Georgia,'Times New Roman',serif;color:#102f50;margin:0 0 12px;letter-spacing:-.025em}
+.project-card-content p{color:#4c6075;font-size:16px;line-height:1.68;margin:0 0 18px;flex:1}
+.project-card-tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none;padding:0;margin:0 0 20px}
+.project-card-tags li{font-size:13px;line-height:1.3;border:1px solid #dae6ef;color:#294f72;background:#f4f8fc;border-radius:5px;padding:6px 9px}
+.project-card-actions{display:flex;flex-wrap:wrap;gap:11px;align-items:center;margin-top:auto}
+.project-card-actions .btn{min-height:45px;cursor:pointer}
+.project-card-actions .project-demo{color:#075da1;font-size:15px;font-weight:650;text-decoration:underline;text-underline-offset:4px;padding:10px 2px}
+.more-work-label{font-size:15px;color:#1d4f78;letter-spacing:.055em;text-transform:uppercase;font-weight:650;margin:0 0 15px}
+.project-dialog{width:min(820px,calc(100% - 32px));max-height:calc(100% - 32px);padding:0;border:1px solid #d7e3ed;border-radius:12px;color:#153651;background:#fff;box-shadow:0 25px 80px #00192d55;overflow:auto}
+.project-dialog::backdrop{background:rgba(6,25,47,.65);backdrop-filter:blur(6px)}
+.project-dialog-inner{padding:26px 30px 30px}
+.project-dialog-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.project-dialog-top .project-kicker{margin:0}
+.project-close{width:42px;height:42px;display:grid;place-items:center;border:1px solid #dae5ed;border-radius:7px;background:#f6f9fc;color:#133c61;font-size:30px;cursor:pointer;line-height:1}
+.project-dialog h2{font:400 clamp(26px,4vw,40px)/1.2 Georgia,'Times New Roman',serif;color:#103553;letter-spacing:-.025em;margin:8px 0 10px}
+.project-dialog-desc{font-size:16px;line-height:1.65;color:#536c80;margin:0 0 18px}
+.project-gallery{background:#f1f5f8;border:1px solid #dce7ee;border-radius:8px;overflow:hidden}
+.project-gallery img{display:block;height:clamp(220px,48vh,420px);width:100%;object-fit:contain;background:#172f43}
+.project-gallery-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 12px}
+.project-gallery-bar button{flex-shrink:0;width:42px;height:40px;border:1px solid #c6d8e8;border-radius:6px;background:white;color:#075fa7;font-size:28px;line-height:1;cursor:pointer}
+.project-gallery-bar span{font-size:14px;font-weight:600;color:#355677;text-align:center}
+.project-detail-features{display:flex;gap:8px;flex-wrap:wrap;margin:17px 0}
+.project-detail-features span{background:#eaf3fb;border-radius:5px;color:#214f77;font-weight:600;font-size:14px;padding:8px 11px}
+.project-dialog-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+.project-dialog-actions #projectDemoNote{font-size:14px;line-height:1.5;color:#52697c;flex:1;min-width:160px}
+html[dir=rtl] .project-card-content h3,html[dir=rtl] .project-dialog h2{font-family:Tahoma,Arial,sans-serif;letter-spacing:0}
+html[dir=rtl] .project-kicker{letter-spacing:0}
+@media(max-width:710px){.project-showcase{grid-template-columns:minmax(0,1fr);gap:18px;margin:12px 0 30px}.project-card-content{padding:20px}.project-cover{aspect-ratio:16/10}.project-cover .project-kind{bottom:12px;inset-inline-start:12px}.project-card-content h3{font-size:27px}.project-card-actions{gap:10px}.project-dialog{width:calc(100% - 20px);max-height:calc(100% - 20px)}.project-dialog-inner{padding:18px 17px 22px}.project-gallery img{height:clamp(175px,38vh,280px)}.project-gallery-bar{gap:5px;padding:7px}.project-gallery-bar span{font-size:13px}.project-dialog-actions .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.project-feature-card,.project-cover img{transition:none!important;transform:none!important}}
+/* Prominent direct links requested by ITEC. */
+.project-quick-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px;background:#e7f1fa;border:1px solid #d7e5f2;border-radius:8px;padding:14px 17px;margin:0 0 18px}
+.project-quick-label{font-size:14px;color:#2c5678;font-weight:650;margin-inline-end:4px}
+.project-quick-button{display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:12px 18px;border-radius:6px;color:#fff;background:#096cbb;border:1px solid #096cbb;font-weight:650;font-size:15px;text-align:center;transition:background .18s ease}
+.project-quick-button:hover,.project-quick-button:focus-visible{background:#07528e;color:#fff}
+.project-details-btn{min-height:45px;padding:10px 14px;border:1px solid #a9c2d8;border-radius:6px;background:#fff;color:#22547d;cursor:pointer;font-weight:600;font-size:14px}
+.project-details-btn:hover,.project-details-btn:focus-visible{background:#eef5fa}
+.project-backup-link{font-weight:600;color:#0c69ae;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.project-dialog-actions #projectDemoNote{flex-basis:100%}
+@media(max-width:710px){.project-quick-links{align-items:stretch;padding:12px;gap:9px}.project-quick-label{width:100%}.project-quick-button{width:100%}.project-card-actions{width:100%}.project-card-actions .project-open-btn,.project-card-actions .project-details-btn{flex:1;text-align:center}}

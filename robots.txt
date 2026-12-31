@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://itecfoundationleb.com/sitemap.xml
