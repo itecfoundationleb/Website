@@ -1,0 +1,20 @@
+.founder-cv{padding:21px 0 18px;border-top:1px solid #dce9f4;border-bottom:1px solid #dce9f4;margin:20px 0}
+.founder-cv h3{font-size:1.22rem;color:#103d66;margin:0 0 14px;font-weight:800}
+.cv-highlights{padding-inline-start:1.15rem;list-style:disc;margin:0 0 20px;display:grid;gap:9px;color:#274965;font-size:15px;line-height:1.6}
+.cv-highlights li::marker{color:#087dc7}
+.cv-actions,.cv-modal-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cv-secondary{border:1px solid #aad0eb;background:#edf7ff;color:#145d93;box-shadow:0 3px 0 #a4c8df}
+.cv-dialog{border:1px solid #b6d2e9;border-radius:18px;width:min(780px,calc(100vw - 26px));max-height:calc(100dvh - 22px);padding:0;color:#193b59;box-shadow:0 20px 80px #071c4280;overflow:hidden}
+.cv-dialog[open]{display:flex;flex-direction:column}
+.cv-dialog::backdrop{background:#0b2946ad;backdrop-filter:blur(4px)}
+.cv-modal-head{padding:18px 20px 9px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;background:#f5faff}
+.cv-modal-head h2{font-size:clamp(1.05rem,3vw,1.45rem);margin:0 0 6px;line-height:1.23}
+.cv-modal-head p{margin:0;font-size:13px;color:#527087}
+.cv-close{display:flex;gap:7px;align-items:center;background:#fff;border:1px solid #c4dced;border-radius:9px;font-size:14px;font-weight:700;min-height:42px;padding:7px 10px;color:#16446a;cursor:pointer;white-space:nowrap}
+.cv-close span:first-child{font-size:24px;line-height:1}
+.cv-modal-tools{padding:10px 20px 14px;background:#f5faff;border-bottom:1px solid #cfe1f1;font-size:13px}
+.cv-modal-tools>a:not(.button){color:#0b6eac;text-decoration:underline}
+.cv-pages{overflow:auto;min-height:0;overscroll-behavior:contain;background:#e4edf6;padding:16px;direction:ltr;text-align:center}
+.cv-pages img{display:block;width:100%;height:auto;max-width:700px;box-shadow:0 3px 9px #102d4629;margin:0 auto 16px}
+.cv-dialog button:focus-visible,.cv-dialog a:focus-visible,.cv-actions button:focus-visible,.cv-actions a:focus-visible{outline:3px solid #1993d4;outline-offset:3px}
+@media(max-width:540px){.cv-actions .button{flex:1 1 100%}.cv-modal-head{padding:14px 12px 8px}.cv-modal-tools{padding:8px 12px 12px}.cv-pages{padding:5px}.cv-close span:last-child{display:none}}

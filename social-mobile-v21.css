@@ -1,0 +1,80 @@
+/* Keep all four social shortcuts in a compact vertical glass rail on phones and tablets. */
+@media (max-width: 850px) {
+  body.option-c .social-rail, .inside-social {
+    position: fixed;
+    top: 50%;
+    bottom: auto;
+    left: max(2px, env(safe-area-inset-left));
+    right: auto;
+    transform: translateY(-50%);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-auto-flow: row;
+    gap: 3px;
+    padding: 3px;
+    width: auto;
+    max-width: 44px;
+    border-radius: 22px;
+    box-sizing: border-box;
+    background: linear-gradient(155deg, #edf7ffad, #d3e9f87a);
+    border: 1px solid #bdd9ed9a;
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 3px 12px #061c351c;
+  }
+  body.option-c .social-rail a, .inside-social a {
+    width: 36px;
+    height: 40px;
+    min-width: 36px;
+    min-height: 40px;
+    box-sizing: border-box;
+    margin: 0;
+    display: grid;
+    place-items: center;
+  }
+  body.option-c .social-rail a .icon, .inside-social a .inside-social-icon {
+    width: 19px;
+    height: 19px;
+  }
+  body.option-c .social-rail a[aria-label=WhatsApp] .icon, .inside-social a[aria-label=WhatsApp] .inside-social-icon {
+    width: 22px;
+    height: 22px;
+  }
+  body.option-c .social-rail .rail-label {
+    left: calc(100% + 8px);
+    right: auto;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+  }
+  body.option-c .social-rail a:hover .rail-label,
+  body.option-c .social-rail a:focus-visible .rail-label { transform: translateY(-50%); }
+  /* Preserve a real gutter so the fixed rail cannot obstruct reading or actions. */
+  body.option-c main .shell, body.option-c footer .shell,
+  body main .container, body footer .container {
+    width: calc(100% - 64px) !important;
+    margin-left: 52px !important;
+    margin-right: 12px !important;
+  }
+  body { padding-bottom: 0; }
+  body.option-c footer.footer { padding-bottom: 16px; }
+}
+@media (max-width: 850px) and (hover: none) {
+  body.option-c .social-rail a .rail-label { display: none; }
+  body.option-c .social-rail a:hover, .inside-social a:hover { transform: none; }
+}
+@media (max-height: 360px) and (max-width: 850px) {
+  body.option-c .social-rail a, .inside-social a {height: 32px; min-height: 32px;}
+  body.option-c .social-rail, .inside-social {gap: 2px;}
+}
+/* Keep the language and hamburger controls fully visible on compact phones. */
+@media(max-width: 480px) {
+  .about-header .header-inner {width:calc(100% - 16px);gap:6px;}
+  .about-header .brand{min-width:0;gap:6px}
+  .about-header .brand img{width:86px}
+  .about-header .brand span{max-width:76px;font-size:8px;padding-left:5px}
+  .about-header .actions{gap:5px;flex-shrink:0}
+  .about-header .actions button{padding:8px;min-height:44px}
+  .about-header .actions #menu{width:44px;height:44px}
+}
+@media(max-width:360px){.about-header .brand span{display:none}}
