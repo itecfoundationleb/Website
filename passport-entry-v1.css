@@ -1,0 +1,49 @@
+/* New learning portal entry. Namespaced; independent of existing page styling. */
+#passportPortal{padding:30px 0 14px}
+.ps-feature{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:18px;text-decoration:none!important;color:#173d5d!important;background:linear-gradient(125deg,#f2faff 0%,#fff 52%,#d9eaf8 100%);border:1px solid #b8d5e8;border-radius:22px;box-shadow:0 10px 30px #143d5e12;overflow:hidden;position:relative;min-height:315px;transition:box-shadow .24s,border-color .24s}
+.ps-feature:hover{border-color:#5a9ccb;box-shadow:0 15px 30px #143d5e22}
+.ps-feature:focus-visible{outline:3px solid #2475ab;outline-offset:4px}
+.ps-copy{padding:32px 0 32px 36px;min-width:0;z-index:2}
+[dir=rtl] .ps-copy{padding:32px 36px 32px 0}
+.ps-kicker{display:inline-block;color:#1b6c9e;font-size:12px;font-weight:800;letter-spacing:.055em}
+.ps-copy h2{font-size:clamp(27px,3.1vw,43px);line-height:1.12;color:#153e60!important;letter-spacing:-.035em;margin:9px 0 12px;font-weight:750}
+[dir=rtl] .ps-copy h2{letter-spacing:0;line-height:1.3}
+.ps-copy p{font-size:16px;line-height:1.55;color:#42627b;margin:0 0 16px}
+.ps-meta{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 20px}
+.ps-pill{background:#e7f2fa;border:1px solid #c0d9e9;color:#225c82;padding:5px 9px;border-radius:20px;font-size:12px;font-weight:680;white-space:normal}
+.ps-pill:first-child{background:#d5e9f8;border-color:#a8cde6}
+.ps-cta{display:inline-flex;align-items:center;gap:10px;background:#176fa6;color:#fff;padding:10px 15px;border-radius:9px;font-size:14px;font-weight:750;box-shadow:0 4px 10px #175e9330}
+.ps-cta svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+[dir=rtl] .ps-cta svg{transform:rotate(180deg)}
+.ps-visual{position:relative;align-self:stretch;min-height:300px;background:radial-gradient(ellipse at 55% 45%,#fff9,#b6d8f029 54%,transparent 76%);display:grid;place-items:center;overflow:hidden;direction:ltr}
+.ps-stage{position:relative;width:min(350px,90%);height:280px;perspective:850px;display:grid;place-items:center}
+.ps-book{position:absolute;inset:auto;left:35%;top:14px;width:155px;height:218px;transform:rotate(-9deg);transform-style:preserve-3d;z-index:3}
+.ps-book-shadow{position:absolute;left:24%;top:220px;width:235px;height:34px;transform:rotate(-9deg);border-radius:50%;background:#164a7455;filter:blur(13px)}
+.ps-cover,.ps-leaf{position:absolute;inset:0;border-radius:9px 14px 14px 9px;display:flex;flex-direction:column;align-items:center}
+.ps-leaf{background:linear-gradient(110deg,#ebdfc4,#fffdf5 12%,#f1e7d2 100%);border:1px solid #bcae90;box-shadow:4px 3px 0 #d4c5a5,7px 5px 0 #c5b490,10px 11px 16px #173b5e38;padding:16px 8px 10px;transform:translate(5px,4px) rotate(1deg)}
+.ps-leaf-label{font:700 9px/1.1 Arial,sans-serif;color:#345e7b;text-align:center;letter-spacing:.04em;margin-bottom:15px}
+.ps-stamps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;align-content:center;width:100%}
+.ps-stamp{display:flex;flex-direction:column;justify-content:center;align-items:center;border:1px solid #216f9a;border-radius:50%;width:60px;height:60px;color:#236388;font-size:8px;font-weight:750;line-height:1.1;text-align:center;outline:1px dashed #73a4ba;outline-offset:-4px;transform:rotate(-9deg);padding:4px}
+.ps-stamp:nth-child(2n){transform:rotate(8deg)}
+.ps-stamp i{font-style:normal;font-size:7px;margin-bottom:3px;opacity:.8}
+.ps-cover{background:radial-gradient(ellipse at 22% 15%,#25547a,#113653 64%,#0a263d);border:1px solid #08253e;box-shadow:inset 2px 2px 2px #7ba3c24e,inset -3px -2px 2px #020c18a8,3px 5px 0 #07243d,6px 10px 18px #0d345f52;color:#f0d49b;justify-content:space-between;text-align:center;padding:32px 8px 24px;transform-origin:0 50%;backface-visibility:hidden;transform:rotateY(-11deg) translateZ(6px);transition:transform .65s cubic-bezier(.24,.75,.32,1)}
+.ps-cover:before{content:"";position:absolute;inset:7px;border:1px solid #c2a97555;border-radius:5px;pointer-events:none}
+.ps-cover-top{font-size:14px;font-weight:780;letter-spacing:.12em;line-height:1.35}
+.ps-cover img{width:95px;height:auto;object-fit:contain;filter:drop-shadow(0 1px 0 #094269)}
+.ps-cover-bottom{font-size:7px;font-weight:750;letter-spacing:.12em}
+[dir=rtl] .ps-cover-top,[dir=rtl] .ps-cover-bottom{letter-spacing:0;direction:rtl}
+.ps-ticket{position:absolute;top:156px;left:57%;width:136px;height:92px;border-radius:8px;background:#fff;border:1px solid #a8cde2;box-shadow:3px 5px 0 #b4cede,4px 9px 15px #23577936;transform:rotate(9deg);z-index:4;display:flex;flex-direction:column;gap:9px;padding:0 10px 8px;transition:transform .45s ease;color:#1b4e72}
+.ps-ticket-title{margin:0 -10px;padding:6px 9px;border-radius:7px 7px 0 0;background:#d8ecf9;font-size:8px;font-weight:750;letter-spacing:.02em}
+.ps-ticket b{font-size:12px;line-height:1}
+.ps-ticket small{font-size:10px;font-weight:700}
+.ps-ticket-stripes{position:absolute;bottom:13px;right:10px;width:23px;height:12px;background:repeating-linear-gradient(90deg,#6191ae 0 1px,transparent 1px 2px,#6191ae 2px 4px,transparent 4px 6px);opacity:.75}
+@media(hover:hover) and (pointer:fine){.ps-feature:hover .ps-cover,.ps-feature:focus-visible .ps-cover{transform:rotateY(-147deg) translateZ(6px)}.ps-feature:hover .ps-ticket,.ps-feature:focus-visible .ps-ticket{transform:rotate(5deg) translate(12px,3px)}}
+#passportProjectSpotlight{margin:0 0 24px}
+.ps-project-feature{min-height:280px}.ps-project-feature .ps-copy h2{font-size:clamp(25px,2.7vw,36px)}.ps-project-feature .ps-visual{min-height:265px}.ps-project-feature .ps-stage{transform:scale(.9)}
+@media(max-width:760px){#passportPortal{padding:18px 0 9px}.ps-feature{grid-template-columns:1fr;gap:0;min-height:0;border-radius:17px}.ps-copy,[dir=rtl] .ps-copy{padding:22px 20px 4px}.ps-copy h2{font-size:28px}.ps-copy p{font-size:15px}.ps-meta{margin-bottom:13px}.ps-visual,.ps-project-feature .ps-visual{min-height:250px}.ps-stage{height:252px;transform:scale(.89);transform-origin:center center}.ps-project-feature .ps-stage{transform:scale(.85)}}
+@media(prefers-reduced-motion:reduce){.ps-cover,.ps-ticket,.ps-feature{transition:none!important}}
+
+/* User requested no visible pause icon during normal banner browsing.
+   Preserve keyboard and assistive-technology access, and existing reduced-motion handling. */
+#slidePause:not(:focus-visible){position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;border:0!important;white-space:nowrap!important}
+#slidePause:focus-visible{position:relative!important;clip:auto!important;clip-path:none!important;outline:2px solid #fff;outline-offset:3px}
